@@ -4,7 +4,10 @@ public class GradeCalculator
 { 
 	public static int calculateTotal(int m1, int m2, int m3) 
 	{ 
-		return m1 + m2 + m3; 
+		if(isPositive(m1 + m2 + m3))
+			return m1 + m2 + m3; 
+		else
+			return 0;
 		}
 	public static double calculateAverage(int m1, int m2, int m3) 
 	{ 
@@ -13,7 +16,22 @@ public class GradeCalculator
 	public static boolean isPass(double average)
 	{ 
 		return average >= 42.0; 
-		} 
+	} 
+	public static boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if(number < 0){
+            return false;
+        }
+        else if(number > 0){
+            return true;
+        }
+        else {
+        	return false;
+        }
+        
+    }
+
 	public static void main(String[] args)
 	{ 
 		int m1 = 75, m2 = 68, m3 = 82;

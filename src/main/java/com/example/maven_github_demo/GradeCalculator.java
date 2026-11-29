@@ -18,6 +18,7 @@ public class GradeCalculator
 		return average >= 42.0; 
 	} 
 	public static boolean isPositive(int number) {
+		
         if (number > 0) {
             return true;
         } else if(number < 0){
@@ -31,6 +32,9 @@ public class GradeCalculator
         }
         
     }
+	public void unusedVariable() {
+	    int unused = 100;
+	}
 
 	public static void main(String[] args)
 	{ 

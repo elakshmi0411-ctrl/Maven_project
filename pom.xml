@@ -96,8 +96,22 @@
     <artifactId>sonar-maven-plugin</artifactId>
     <version>5.8.0.7211</version>
 </plugin>
+ <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-jar-plugin</artifactId>
+            <version>3.4.2</version>
+            <configuration>
+                <archive>
+                    <manifest>
+                        <mainClass>com.example.maven_github_demo.Main</mainClass>
+                    </manifest>
+                </archive>
+            </configuration>
+        </plugin>
+
 
       </plugins>
     </pluginManagement>
+    
   </build>
 </project>

@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "vijaycp12/jenkins-docker"
+        DOCKER_IMAGE = "lakshmee04/jenkins"
         IMAGE_TAG = "build-${BUILD_NUMBER}"
     }
 
@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/vijaycp12/Maven_project'
+                    url: 'https://github.com/elakshmi0411-ctrl/Maven_project'
             }
         }
 
@@ -24,7 +24,7 @@ pipeline {
         stage('Docker Image Build') {
             steps {
                 echo 'Building Docker image...'
-                bat 'docker build -t vijaycp12/jenkins-docker:build-%BUILD_NUMBER% .'
+                bat 'docker build -t lakshmee04/jenkins:build-%BUILD_NUMBER% .'
             }
         }
 
